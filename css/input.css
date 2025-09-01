@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+body {
+  font-family: popins, sans-serif;
+}
+
+.sour-gummy {
+  font-family: "Sour Gummy", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+
+.scroll-container {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Dot indicator styles */
+.dot-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+.dot-active {
+  background-color: #3A1E13;
+  transform: scale(1.5);
+}
+
+.dot-inactive {
+  background-color: #57352C;
+}
